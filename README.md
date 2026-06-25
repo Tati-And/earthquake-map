@@ -45,8 +45,8 @@ python earthquake_map.py
 
 ### Screenshot
 
-> _Map opens as an interactive HTML page in your browser_
-
+![Main window](screenshot.png)
+ 
 ---
 
 ## Русский
@@ -90,4 +90,9 @@ python earthquake_map.py
 
 ---
 
+### Скриншот
+
+![Главное окно приложения](screenshot.png)
+
+---
 *Data provided by the U.S. Geological Survey (USGS)*
